@@ -20,3 +20,7 @@ Never connect unprotected piezo output to electronics, exceed component ratings 
 | Run ID | Source state | Mount location | Target/actual sample rate | Duration | Notes |
 |---|---|---|---|---|---|
 | bench-001 | stationary | TBD | 200 Hz / TBD | 10 s | TBD |
+
+## Controlled motor extension
+
+For the proposed PWM-controlled vibration motor setup and its 800 Hz starting sampling plan, see [controllable vibration bench](bench-rig.md). This extension is a design, not a measured result.

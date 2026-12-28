@@ -6,7 +6,7 @@ KinetIQ explores whether machine vibration can both provide useful condition-mon
 
 ## Status — v0.1 (bench research)
 
-No pump is available for initial development. A guarded low-voltage USB fan or an enclosed vibration motor is the initial mechanical surrogate. This is **not** a validated pump fault-detection product. Cavitation, dry running and bearing damage cannot yet be identified or prevented reliably.
+No pump is available for initial development. A guarded low-voltage USB fan or a guarded factory-eccentric DC vibration motor is the initial mechanical surrogate. A controllable test bench is planned in [the v0.2 bench design](docs/bench-rig.md). This is **not** a validated pump fault-detection product. Cavitation, dry running and bearing damage cannot yet be identified or prevented reliably.
 
 ## Development architecture
 
@@ -48,6 +48,7 @@ This generates labeled **synthetic** acceleration data and computes window-level
 
 - [Architecture and engineering decisions](docs/architecture.md)
 - [Bench test protocol](docs/bench-test.md)
+- [Controllable vibration bench v0.2 design](docs/bench-rig.md)
 - [Bill of materials (Turkish)](docs/bom.md)
 
 No credentials, customer data, real machine recordings or proprietary manufacturer documents belong in this public repository. The project is a research prototype, not a safety interlock. 

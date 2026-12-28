@@ -27,3 +27,7 @@ At a manufacturer-approved test rig, use labeled healthy states and documented s
 - ADXL345 datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL345.pdf
 - LTC3588-1 product documentation: https://www.analog.com/en/products/ltc3588-1.html
 - ESP-NOW API: https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/network/esp_now.html
+
+## v0.2 bench extension
+
+See [controllable vibration bench](bench-rig.md) for the motor controller, separate powered gateway, proposed 800 Hz sampling for motor trials, and isolated harvesting experiments. The 200 Hz fan demonstration settings do not automatically apply to faster motors.
